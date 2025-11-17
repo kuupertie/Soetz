@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soetz ! by Sterre en Inge – Portfolio Webshop</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background-color: #fff7f3;
+        color: #5a4a42;
+    }
+
+    /* ---------- HEADER ---------- */
+    header {
+        background-color: #BF1A1A;
+        padding: 20px 40px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        color: white;
+    }
+
+    header img {
+        height: 80px;
+        border-radius: 50%;
+    }
+
+    nav a {
+        margin-left: 20px;
+        color: white;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 1.1em;
+    }
+
+    nav a:hover {
+        text-decoration: underline;
+    }
+
+    /* ---------- HERO ---------- */
+    .hero {
+        text-align: center;
+        padding: 60px;
+        background-color: #ffe3dc;
+    }
+
+    .hero h1 {
+        font-size: 3em;
+        margin-bottom: 10px;
+        color: #cf6f70;
+    }
+
+    .hero p {
+        font-size: 1.2em;
+        font-style: italic;
+    }
+
+    /* ---------- PRODUCT GRID ---------- */
+    .products {
+        padding: 40px;
+    }
+
+    .products h2 {
+        text-align: center;
+        color: #cf6f70;
+        font-size: 2.5em;
+        margin-bottom: 30px;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+    }
+
+    .product {
+        background-color: white;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        text-align: center;
+    }
+
+    .product img {
+        width: 100%;
+        border-radius: 10px;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    .product h3 {
+        margin: 10px 0 5px;
+        color: #e98f90;
+    }
+
+    .product p {
+        font-size: 0.95em;
+    }
+
+    /* ---------- CONTACT ---------- */
+    .contact {
+        background-color: #ffe3dc;
+        padding: 50px;
+        text-align: center;
+    }
+
+    .contact h2 {
+        color: #cf6f70;
+        font-size: 2.2em;
+        margin-bottom: 10px;
+    }
+
+    .contact p {
+        margin-bottom: 20px;
+    }
+
+    .contact form input, .contact form textarea {
+        width: 80%;
+        max-width: 450px;
+        padding: 12px;
+        margin-bottom: 15px;
+        border-radius: 8px;
+        border: 1px solid #cf6f70;
+        font-size: 1em;
+    }
+
+    .contact button {
+        background-color: #e98f90;
+        border: none;
+        padding: 12px 24px;
+        color: white;
+        font-size: 1em;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+    .contact button:hover {
+        background-color: #d17a7b;
+    }
+
+
+
+    /* ---------- FOOTER ---------- */
+    footer {
+        background-color: #e98f90;
+        text-align: center;
+        padding: 15px;
+        color: white;
+    }
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo.jpg" alt="Soetz logo">
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#producten">Producten</a>
+        <a href="#contact">Contact</a>
+	
+
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Soetz! by Sterre en Inge </h1>
+    <p>Zoete lekkernijen, exclusief en vers uit onze keuken.</p>
+
+<p>Wij zijn Inge en Sterre (moeder en dochter) en vinden het erg leuk om samen te bakken. </p>
+<p>Omdat we niet alles alleen kunnen opeten, willen we jullie kennis laten maken met onze lekkernijen </p>
+</section>
+
+<section class="products" id="producten">
+    <h2>Onze Treats</h2>
+    <div class="grid">
+
+        <div class="product">
+            <img src="brownie.jpeg" alt="">
+            <h3>Brownie</h3>
+            <p>Rijke brownie met cookie crumble ✨Ook verkrijgbaar met andere heerlijke toppings zoals: -witte chocola & Oreo,
+-Biscoff Lotus
+-hazelnoot & Nutella🤎.</p>
+        </div>
+
+        <div class="product">
+            <img src="kersenkwark.jpeg" alt="">
+            <h3>Kersen kwarktaart</h3>
+            <p>Op een knapperige Bastogne-bodem 🍪
+Fris, luchtig en perfect in balans — met de zoete, fruitige smaak van kersen voor 8 personen.
+
+Ook verkrijgbaar in andere fruit smaken! (Bvb)
+-🍓 Aardbei
+-🫐 blauwe bes
+-🍋 Lemon curd.</p>
+        </div>
+
+        <div class="product">
+            <img src="stroopwafel.jpeg" alt="">
+            <h3>Mini stroopwafeltaartjes 🧡</h3>
+            <p>Bodem van heerlijk sloffendeeg, gevuld met romige botercrème met stukjes stroopwafel 🍯 op basis van banketbakkersroom.
+Afgewerkt met karamelslagroom
+
+Heerlijk klein genietmomentje — diameter ca. 5 cm ✨</p>
+        </div>
+
+        <div class="product">
+            <img src="espresso.jpeg" alt="">
+            <h3>Espresso koekjes!🍪☕️</h3>
+            <p>Knapperige bruine suikerkoekjes met een rijke espresso-smaak en een smeuïge binnenkant, afgewerkt met een drizzle van witte chocolade en subtiele kerstdecoratie🎄. Perfect bij een kopje koffie☕️.</p>
+        </div>
+
+        <div class="product">
+            <img src="espresso.jpeg" alt="">
+            <h3>Sweet Pastry Mix</h3>
+            <p>Een selectie van onze lekkerste kleine zoete baksels.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact</h2>
+    <p>Heb je een vraag of wil je een bestelling plaatsen? Laat het ons weten via xx@xx.com of app naar 06-xxxxx!</p>
+
+</section>
+
+
+
+
+<footer>
+    © 2025 Soetz! Treats – Met liefde gebakken
+</footer>
+
+</body>
+</html>
+```
